@@ -1,0 +1,17 @@
+Metric,Scope,Unit,Treatment,Control,Abs_Diff,Pct_Lift,CI_95_Low,CI_95_High,Test_Stat,p_value,Significant_5pct,Statistical_Test,p_value_fmt
+1. Conversion Rate (Night),Night,%,21.5281,21.175,0.3531,1.67,-0.4307,1.1369,0.8829,0.3772794577213896,No,Two-proportion z-test (user-level),0.3773
+1b. Conversion Rate (Overall),All Orders,%,89.4966,89.4556,0.0411,0.05,-0.5459,0.628,0.1372,0.8908904988649937,No,Two-proportion z-test (user-level),0.8909
+2. Orders per Assigned User (All),All Orders,orders/user,4.2006,4.0714,0.1292,3.17,0.0635,0.1949,3.8559,0.00011548372926808859,Yes,Welch's two-sample t-test (user-level),0.0001
+2b. Day Orders per Assigned User (Guardrail),Day,orders/user,3.4539,3.4213,0.0326,0.95,-0.026,0.0912,1.0912,0.2751700305902763,No,Welch's two-sample t-test (user-level),0.2752
+3. Night Orders per Assigned User,Night,orders/user,0.7467,0.6501,0.0966,14.85,0.067,0.1262,6.3914,1.6609750493178342e-10,Yes,Welch's two-sample t-test (user-level),< 0.0001
+4. Average Order Value (Night AOV),Night,₹/order,475.5359,474.5427,0.9932,0.21,-4.2066,6.193,0.3744,0.7081192214413223,No,Delta-method z-test (user-clustered ratio),0.7081
+4b. Average Order Value (Overall AOV),All Orders,₹/order,558.5882,558.1477,0.4405,0.08,-2.1327,3.0137,0.3355,0.7372289648377526,No,Delta-method z-test (user-clustered ratio),0.7372
+5. Net Revenue per Assigned User (Night),Night,₹/user,76.3569,82.5568,-6.1999,-7.51,-9.6693,-2.7305,-3.5026,0.00046130590707116407,Yes,Welch's two-sample t-test (user-level),0.0005
+5b. Net Revenue per Assigned User (All),All Orders,₹/user,557.3239,557.1441,0.1798,0.03,-8.927,9.2867,0.0387,0.9691245812488299,No,Welch's two-sample t-test (user-level),0.9691
+5c. GMV per Assigned User (Night),Night,₹/user,355.0855,308.5141,46.5714,15.1,32.0307,61.1121,6.2776,3.4732845146968095e-10,Yes,Welch's two-sample t-test (user-level),< 0.0001
+"6. Contribution Margin per Assigned User (Night, Fully-Loaded)",Night,₹/user,-24.5768,-5.4058,-19.1711,-354.64,-20.5,-17.8422,-28.2755,4.88099262737146e-174,Yes,Welch's two-sample t-test (user-level),< 0.0001
+"6b. Variable CM per Assigned User (Night, Ex-Store Cost)",Night,₹/user,27.8211,40.2984,-12.4774,-30.96,-14.1554,-10.7993,-14.574,5.50278393640362e-48,Yes,Welch's two-sample t-test (user-level),< 0.0001
+6c. Contribution Margin per Assigned User (All Orders),All Orders,₹/user,311.9727,326.1314,-14.1587,-4.34,-20.3885,-7.9289,-4.4546,8.427710265103089e-06,Yes,Welch's two-sample t-test (user-level),< 0.0001
+"7. Contribution Margin per Order (Night, Fully-Loaded)",Night,₹/order,-32.9137,-8.3149,-24.5987,-295.84,-26.1694,-23.0281,-30.6965,0.0,Yes,Delta-method z-test (user-clustered ratio),< 0.0001
+"7b. Variable CM per Order (Night, Ex-Store Cost)",Night,₹/order,37.2584,61.9853,-24.7269,-39.89,-25.8681,-23.5857,-42.4689,0.0,Yes,Delta-method z-test (user-clustered ratio),< 0.0001
+7c. Contribution Margin per Order (All Orders),All Orders,₹/order,74.268,80.1025,-5.8345,-7.28,-6.7932,-4.8757,-11.9274,0.0,Yes,Delta-method z-test (user-clustered ratio),< 0.0001

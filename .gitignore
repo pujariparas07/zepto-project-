@@ -1,0 +1,20 @@
+# Secrets & local environment
+.env
+*.env
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Oversized generated SQLite DB (~194.7 MB > GitHub 100 MB limit; dashboard uses in-memory SQLite from data/CLEAN)
+data/processed/zippto_night_owl.db
